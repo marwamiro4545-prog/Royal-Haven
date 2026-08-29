@@ -1,0 +1,2643 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Royal Haven Hotel Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+<div class="hotel-manager">
+
+
+<!-- ==================================================
+     SIDEBAR
+================================================== -->
+
+<aside class="sidebar">
+
+
+    <div class="logo-box">
+
+        <div class="logo-icon">
+            RH
+        </div>
+
+        <div>
+
+            <h1>
+                Royal Haven
+            </h1>
+
+            <span>
+                Luxury Hotel
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <div class="manager-title">
+
+        <span>
+            لوحة التحكم
+        </span>
+
+    </div>
+
+
+    <nav class="sidebar-menu">
+
+
+        <a href="#dashboard" class="menu-item active">
+
+            <span class="menu-icon">
+                ⌂
+            </span>
+
+            <span>
+                الرئيسية
+            </span>
+
+        </a>
+
+
+        <a href="#rooms" class="menu-item">
+
+            <span class="menu-icon">
+                ▣
+            </span>
+
+            <span>
+                الغرف والأجنحة
+            </span>
+
+        </a>
+
+
+        <a href="#reservations" class="menu-item">
+
+            <span class="menu-icon">
+                ▤
+            </span>
+
+            <span>
+                الحجوزات
+            </span>
+
+        </a>
+
+
+        <a href="#guests" class="menu-item">
+
+            <span class="menu-icon">
+                ♙
+            </span>
+
+            <span>
+                النزلاء
+            </span>
+
+        </a>
+
+
+        <a href="#restaurant" class="menu-item">
+
+            <span class="menu-icon">
+                ♨
+            </span>
+
+            <span>
+                المطعم
+            </span>
+
+        </a>
+
+
+        <a href="#reports" class="menu-item">
+
+            <span class="menu-icon">
+                ◫
+            </span>
+
+            <span>
+                التقارير
+            </span>
+
+        </a>
+
+
+    </nav>
+
+
+    <div class="sidebar-bottom">
+
+
+        <div class="hotel-status">
+
+            <span class="status-dot"></span>
+
+            <div>
+
+                <strong>
+                    الفندق يعمل
+                </strong>
+
+                <small>
+                    النظام متصل
+                </small>
+
+            </div>
+
+        </div>
+
+
+        <div class="team-mini">
+
+            <span>
+                فريق المشروع
+            </span>
+
+            <strong>
+                مهندسة مروة
+            </strong>
+
+            <strong>
+                مهندسة أميرة
+            </strong>
+
+            <strong>
+                مهندسة آمنة
+            </strong>
+
+        </div>
+
+
+    </div>
+
+
+</aside>
+
+
+<!-- ==================================================
+     MAIN CONTENT
+================================================== -->
+
+<main class="main-content">
+
+
+<!-- ==================================================
+     HEADER
+================================================== -->
+
+<header class="top-header">
+
+
+    <div class="welcome">
+
+        <span class="small-title">
+            إدارة الفندق
+        </span>
+
+        <h2>
+
+            مرحباً بك في
+
+            <span>
+                Royal Haven
+            </span>
+
+        </h2>
+
+        <p>
+            كل ما تحتاجه لإدارة فندقك الفاخر في مكان واحد.
+        </p>
+
+    </div>
+
+
+    <div class="header-actions">
+
+
+        <div class="date-box">
+
+            <span>
+                اليوم
+            </span>
+
+            <strong>
+                29 أغسطس 2026
+            </strong>
+
+        </div>
+
+
+        <div class="notification">
+
+            ♢
+
+            <span>
+                3
+            </span>
+
+        </div>
+
+
+        <div class="admin-avatar">
+            م
+        </div>
+
+
+    </div>
+
+
+</header>
+
+
+<!-- ==================================================
+     HERO
+================================================== -->
+
+<section class="hero">
+
+
+    <div class="hero-overlay"></div>
+
+
+    <div class="hero-content">
+
+
+        <span class="hero-label">
+            ★ تجربة إقامة استثنائية
+        </span>
+
+
+        <h2>
+
+            فندقك الفاخر،
+
+            <br>
+
+            <strong>
+                بإدارتك الذكية
+            </strong>
+
+        </h2>
+
+
+        <p>
+
+            تابع الحجوزات والغرف والنزلاء والإيرادات
+            من لوحة تحكم واحدة أنيقة وسهلة الاستخدام.
+
+        </p>
+
+
+        <div class="hero-buttons">
+
+
+            <a href="#reservations" class="gold-button">
+                عرض الحجوزات
+            </a>
+
+
+            <a href="#rooms" class="outline-button">
+                استكشاف الغرف
+            </a>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+<!-- ==================================================
+     STATISTICS
+================================================== -->
+
+<section class="statistics" id="dashboard">
+
+
+    <div class="stat-card">
+
+        <div class="stat-icon gold">
+            ♙
+        </div>
+
+        <div class="stat-info">
+
+            <span>
+                النزلاء الحاليون
+            </span>
+
+            <strong>
+                184
+            </strong>
+
+            <small class="up">
+                ↑ 12% هذا الشهر
+            </small>
+
+        </div>
+
+    </div>
+
+
+    <div class="stat-card">
+
+        <div class="stat-icon blue">
+            ▣
+        </div>
+
+        <div class="stat-info">
+
+            <span>
+                الغرف المحجوزة
+            </span>
+
+            <strong>
+                76
+            </strong>
+
+            <small class="up">
+                ↑ 8% هذا الشهر
+            </small>
+
+        </div>
+
+    </div>
+
+
+    <div class="stat-card">
+
+        <div class="stat-icon green">
+            ✓
+        </div>
+
+        <div class="stat-info">
+
+            <span>
+                الغرف المتاحة
+            </span>
+
+            <strong>
+                28
+            </strong>
+
+            <small>
+                من أصل 104 غرفة
+            </small>
+
+        </div>
+
+    </div>
+
+
+    <div class="stat-card">
+
+        <div class="stat-icon purple">
+            $
+        </div>
+
+        <div class="stat-info">
+
+            <span>
+                إيرادات الشهر
+            </span>
+
+            <strong>
+                248,500
+            </strong>
+
+            <small class="up">
+                ↑ 18.5%
+            </small>
+
+        </div>
+
+    </div>
+
+
+</section>
+
+
+<!-- ==================================================
+     QUICK CONTROL
+================================================== -->
+
+<section class="quick-control">
+
+
+    <div class="quick-control-heading">
+
+        <div>
+
+            <span>
+                CONTROL CENTER
+            </span>
+
+            <h2>
+                مركز التحكم
+            </h2>
+
+        </div>
+
+        <p>
+            الوصول السريع لأهم عمليات إدارة الفندق
+        </p>
+
+    </div>
+
+
+    <div class="quick-actions">
+
+
+        <!-- NEW RESERVATION -->
+
+        <a href="#reservations" class="quick-action">
+
+            <div class="quick-action-icon">
+                +
+            </div>
+
+            <div class="quick-action-content">
+
+                <span>
+                    RESERVATION
+                </span>
+
+                <strong>
+                    حجز جديد
+                </strong>
+
+                <small>
+                    إضافة حجز للنزيل
+                </small>
+
+            </div>
+
+            <b>
+                ←
+            </b>
+
+        </a>
+
+
+        <!-- ROOMS -->
+
+        <a href="#rooms" class="quick-action">
+
+            <div class="quick-action-icon">
+                ▣
+            </div>
+
+            <div class="quick-action-content">
+
+                <span>
+                    ROOMS
+                </span>
+
+                <strong>
+                    إدارة الغرف
+                </strong>
+
+                <small>
+                    متابعة حالة الغرف
+                </small>
+
+            </div>
+
+            <b>
+                ←
+            </b>
+
+        </a>
+
+
+        <!-- GUESTS -->
+
+        <a href="#guests" class="quick-action">
+
+            <div class="quick-action-icon">
+                ♙
+            </div>
+
+            <div class="quick-action-content">
+
+                <span>
+                    GUESTS
+                </span>
+
+                <strong>
+                    إضافة نزيل
+                </strong>
+
+                <small>
+                    تسجيل بيانات النزيل
+                </small>
+
+            </div>
+
+            <b>
+                ←
+            </b>
+
+        </a>
+
+
+        <!-- REPORTS -->
+
+        <a href="#reports" class="quick-action">
+
+            <div class="quick-action-icon">
+                ◫
+            </div>
+
+            <div class="quick-action-content">
+
+                <span>
+                    REPORTS
+                </span>
+
+                <strong>
+                    تقرير الفندق
+                </strong>
+
+                <small>
+                    مشاهدة الأداء والإيرادات
+                </small>
+
+            </div>
+
+            <b>
+                ←
+            </b>
+
+        </a>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- ==================================================
+     HOTEL OVERVIEW
+================================================== -->
+
+<section class="overview-grid">
+
+
+    <!-- OCCUPANCY -->
+
+    <div class="occupancy-card">
+
+
+        <div class="overview-heading">
+
+            <div>
+
+                <span>
+                    LIVE HOTEL STATUS
+                </span>
+
+                <h2>
+                    حالة الفندق الآن
+                </h2>
+
+            </div>
+
+            <div class="occupancy-rate">
+
+                <strong>
+                    78%
+                </strong>
+
+                <small>
+                    نسبة الإشغال
+                </small>
+
+            </div>
+
+        </div>
+
+
+        <div class="occupancy-progress">
+
+            <div class="occupancy-progress-bar">
+
+                <span style="width:78%"></span>
+
+            </div>
+
+            <div class="progress-labels">
+
+                <span>
+                    نسبة الإشغال الحالية
+                </span>
+
+                <strong>
+                    78 من 100
+                </strong>
+
+            </div>
+
+        </div>
+
+
+        <div class="occupancy-details">
+
+
+            <div class="occupancy-stat occupied">
+
+                <div class="overview-dot occupied-dot"></div>
+
+                <div>
+
+                    <strong>
+                        76
+                    </strong>
+
+                    <small>
+                        غرفة مشغولة
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="occupancy-stat available">
+
+                <div class="overview-dot available-dot"></div>
+
+                <div>
+
+                    <strong>
+                        28
+                    </strong>
+
+                    <small>
+                        غرفة متاحة
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="occupancy-stat cleaning">
+
+                <div class="overview-dot cleaning-dot"></div>
+
+                <div>
+
+                    <strong>
+                        12
+                    </strong>
+
+                    <small>
+                        قيد التنظيف
+                    </small>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="occupancy-footer">
+
+            <span>
+                ● الفندق يعمل بكفاءة
+            </span>
+
+            <small>
+                آخر تحديث منذ لحظات
+            </small>
+
+        </div>
+
+
+    </div>
+
+
+    <!-- HOTEL ALERTS -->
+
+    <div class="attention-card">
+
+
+        <div class="attention-heading">
+
+
+            <div>
+
+                <span>
+                    ATTENTION REQUIRED
+                </span>
+
+                <h2>
+                    تنبيهات الفندق
+                </h2>
+
+            </div>
+
+
+            <div class="attention-count">
+
+                <strong>
+                    3
+                </strong>
+
+                <small>
+                    تنبيهات
+                </small>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="attention-list">
+
+
+            <!-- ALERT 1 -->
+
+            <div class="attention-item warning-item">
+
+                <div class="attention-icon">
+                    !
+                </div>
+
+                <div class="attention-text">
+
+                    <strong>
+                        الغرفة 205
+                    </strong>
+
+                    <span>
+                        تحتاج إلى خدمة تنظيف
+                    </span>
+
+                </div>
+
+                <div class="attention-status">
+                    عاجل
+                </div>
+
+            </div>
+
+
+            <!-- ALERT 2 -->
+
+            <div class="attention-item payment-item">
+
+                <div class="attention-icon">
+                    $
+                </div>
+
+                <div class="attention-text">
+
+                    <strong>
+                        دفعة مستحقة
+                    </strong>
+
+                    <span>
+                        حجز النزيل سارة علي
+                    </span>
+
+                </div>
+
+                <div class="attention-status">
+                    مالي
+                </div>
+
+            </div>
+
+
+            <!-- ALERT 3 -->
+
+            <div class="attention-item service-item">
+
+                <div class="attention-icon">
+                    ♧
+                </div>
+
+                <div class="attention-text">
+
+                    <strong>
+                        طلب خدمة غرف
+                    </strong>
+
+                    <span>
+                        الجناح الملكي 101
+                    </span>
+
+                </div>
+
+                <div class="attention-status">
+                    خدمة
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="attention-footer">
+
+            <span>
+                يحتاج إلى متابعة اليوم
+            </span>
+
+            <a href="#reports">
+                عرض التفاصيل ←
+            </a>
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+<!-- ==================================================
+     ROOMS
+================================================== -->
+
+<section class="section" id="rooms">
+
+
+    <div class="section-heading">
+
+
+        <div>
+
+            <span>
+                إقامة استثنائية
+            </span>
+
+            <h2>
+                الغرف والأجنحة
+            </h2>
+
+        </div>
+
+
+        <a href="#" class="view-all">
+            عرض الكل ←
+        </a>
+
+
+    </div>
+
+
+    <div class="rooms-grid">
+
+
+        <!-- ROOM 1 -->
+
+        <article class="room-card">
+
+
+            <div class="room-image suite-image">
+
+
+                <span class="room-status available">
+                    متاحة
+                </span>
+
+
+                <button class="favorite">
+                    ♡
+                </button>
+
+
+            </div>
+
+
+            <div class="room-content">
+
+
+                <span class="room-number">
+                    غرفة 101
+                </span>
+
+
+                <h3>
+                    Royal Deluxe Suite
+                </h3>
+
+
+                <p>
+                    جناح فاخر بإطلالة بانورامية
+                </p>
+
+
+                <div class="room-details">
+
+                    <span>
+                        🛏 سرير كينج
+                    </span>
+
+                    <span>
+                        ♙ 2 نزيل
+                    </span>
+
+                </div>
+
+
+                <div class="room-footer">
+
+
+                    <strong>
+
+                        4,500 ج
+
+                        <small>
+                            / ليلة
+                        </small>
+
+                    </strong>
+
+
+                    <button class="book-button">
+                        حجز
+                    </button>
+
+
+                </div>
+
+
+            </div>
+
+
+        </article>
+
+
+        <!-- ROOM 2 -->
+
+        <article class="room-card">
+
+
+            <div class="room-image deluxe-image">
+
+
+                <span class="room-status occupied">
+                    مشغولة
+                </span>
+
+
+                <button class="favorite">
+                    ♡
+                </button>
+
+
+            </div>
+
+
+            <div class="room-content">
+
+
+                <span class="room-number">
+                    غرفة 205
+                </span>
+
+
+                <h3>
+                    Presidential Suite
+                </h3>
+
+
+                <p>
+                    تصميم ملكي مع مساحة واسعة
+                </p>
+
+
+                <div class="room-details">
+
+                    <span>
+                        🛏 سرير كينج
+                    </span>
+
+                    <span>
+                        ♙ 4 نزلاء
+                    </span>
+
+                </div>
+
+
+                <div class="room-footer">
+
+
+                    <strong>
+
+                        7,800 ج
+
+                        <small>
+                            / ليلة
+                        </small>
+
+                    </strong>
+
+
+                    <button class="book-button disabled">
+                        مشغولة
+                    </button>
+
+
+                </div>
+
+
+            </div>
+
+
+        </article>
+
+
+        <!-- ROOM 3 -->
+
+        <article class="room-card">
+
+
+            <div class="room-image pool-image">
+
+
+                <span class="room-status available">
+                    متاحة
+                </span>
+
+
+                <button class="favorite">
+                    ♡
+                </button>
+
+
+            </div>
+
+
+            <div class="room-content">
+
+
+                <span class="room-number">
+                    غرفة 308
+                </span>
+
+
+                <h3>
+                    Executive Room
+                </h3>
+
+
+                <p>
+                    إطلالة مميزة على المسبح
+                </p>
+
+
+                <div class="room-details">
+
+                    <span>
+                        🛏 سرير كينج
+                    </span>
+
+                    <span>
+                        ♙ 2 نزيل
+                    </span>
+
+                </div>
+
+
+                <div class="room-footer">
+
+
+                    <strong>
+
+                        3,200 ج
+
+                        <small>
+                            / ليلة
+                        </small>
+
+                    </strong>
+
+
+                    <button class="book-button">
+                        حجز
+                    </button>
+
+
+                </div>
+
+
+            </div>
+
+
+        </article>
+
+
+    </div>
+
+
+</section>
+
+
+<!-- ==================================================
+     RESERVATIONS
+================================================== -->
+
+<section class="section reservations-section" id="reservations">
+
+
+    <div class="section-heading">
+
+
+        <div>
+
+            <span>
+                إدارة الإقامات
+            </span>
+
+            <h2>
+                آخر الحجوزات
+            </h2>
+
+        </div>
+
+
+        <button class="add-button">
+            + حجز جديد
+        </button>
+
+
+    </div>
+
+
+    <div class="reservation-table-wrapper">
+
+
+        <table class="reservation-table">
+
+
+            <thead>
+
+                <tr>
+
+                    <th>
+                        النزيل
+                    </th>
+
+                    <th>
+                        الغرفة
+                    </th>
+
+                    <th>
+                        الوصول
+                    </th>
+
+                    <th>
+                        المغادرة
+                    </th>
+
+                    <th>
+                        الحالة
+                    </th>
+
+                    <th>
+                        القيمة
+                    </th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="guest">
+
+                            <div class="guest-avatar">
+                                أ
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    أحمد محمد
+                                </strong>
+
+                                <small>
+                                    ahmed@email.com
+                                </small>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>
+                        Royal Suite 101
+                    </td>
+
+                    <td>
+                        29 أغسطس
+                    </td>
+
+                    <td>
+                        02 سبتمبر
+                    </td>
+
+                    <td>
+
+                        <span class="badge confirmed">
+                            مؤكد
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <strong>
+                            18,000 ج
+                        </strong>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="guest">
+
+                            <div class="guest-avatar second">
+                                س
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    سارة علي
+                                </strong>
+
+                                <small>
+                                    sara@email.com
+                                </small>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>
+                        Presidential 205
+                    </td>
+
+                    <td>
+                        30 أغسطس
+                    </td>
+
+                    <td>
+                        05 سبتمبر
+                    </td>
+
+                    <td>
+
+                        <span class="badge pending">
+                            قيد الوصول
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <strong>
+                            39,000 ج
+                        </strong>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="guest">
+
+                            <div class="guest-avatar third">
+                                م
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    محمد حسن
+                                </strong>
+
+                                <small>
+                                    mohamed@email.com
+                                </small>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>
+                        Executive 308
+                    </td>
+
+                    <td>
+                        31 أغسطس
+                    </td>
+
+                    <td>
+                        03 سبتمبر
+                    </td>
+
+                    <td>
+
+                        <span class="badge confirmed">
+                            مؤكد
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <strong>
+                            9,600 ج
+                        </strong>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="guest">
+
+                            <div class="guest-avatar fourth">
+                                ن
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    نور أحمد
+                                </strong>
+
+                                <small>
+                                    nour@email.com
+                                </small>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>
+                        Deluxe 412
+                    </td>
+
+                    <td>
+                        01 سبتمبر
+                    </td>
+
+                    <td>
+                        04 سبتمبر
+                    </td>
+
+                    <td>
+
+                        <span class="badge cancelled">
+                            ملغي
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <strong>
+                            7,500 ج
+                        </strong>
+
+                    </td>
+
+                </tr>
+
+
+            </tbody>
+
+
+        </table>
+
+
+    </div>
+
+
+</section>
+
+<!-- ==================================================
+     GUESTS MANAGEMENT
+================================================== -->
+
+<section class="guests-management section" id="guests-management">
+
+    <div class="guests-heading">
+
+        <div>
+            <span>GUEST MANAGEMENT</span>
+
+            <h2>إدارة النزلاء</h2>
+
+            <p>
+                متابعة بيانات النزلاء والإقامات الحالية بسهولة ووضوح.
+            </p>
+        </div>
+
+        <button class="guest-add-button">
+            + إضافة نزيل
+        </button>
+
+    </div>
+
+
+    <!-- GUEST SUMMARY -->
+
+    <div class="guest-summary">
+
+        <div class="guest-summary-card">
+            <div class="guest-summary-icon gold">
+                ♙
+            </div>
+
+            <div>
+                <span>إجمالي النزلاء</span>
+                <strong>184</strong>
+                <small>نزيل مسجل</small>
+            </div>
+        </div>
+
+
+        <div class="guest-summary-card">
+            <div class="guest-summary-icon green">
+                ✓
+            </div>
+
+            <div>
+                <span>نزلاء حاليون</span>
+                <strong>76</strong>
+                <small>داخل الفندق الآن</small>
+            </div>
+        </div>
+
+
+        <div class="guest-summary-card">
+            <div class="guest-summary-icon blue">
+                ◷
+            </div>
+
+            <div>
+                <span>وصول اليوم</span>
+                <strong>12</strong>
+                <small>حجز قادم اليوم</small>
+            </div>
+        </div>
+
+
+        <div class="guest-summary-card">
+            <div class="guest-summary-icon purple">
+                ★
+            </div>
+
+            <div>
+                <span>ضيوف VIP</span>
+                <strong>18</strong>
+                <small>نزيل مميز</small>
+            </div>
+        </div>
+
+    </div>
+
+
+    <!-- GUEST LIST -->
+
+    <div class="guests-list-card">
+
+        <div class="guests-list-heading">
+
+            <div>
+                <span>RECENT GUESTS</span>
+
+                <h3>آخر النزلاء</h3>
+            </div>
+
+            <div class="guest-search">
+                🔍
+                <span>البحث عن نزيل</span>
+            </div>
+
+        </div>
+
+
+        <div class="guest-cards">
+
+
+            <!-- GUEST 1 -->
+
+            <div class="guest-profile-card">
+
+                <div class="guest-profile-avatar avatar-one">
+                    أ
+                </div>
+
+                <div class="guest-profile-info">
+
+                    <div class="guest-name-line">
+
+                        <strong>أحمد محمد</strong>
+
+                        <span class="vip-badge">
+                            VIP
+                        </span>
+
+                    </div>
+
+                    <span>
+                        Royal Suite 101
+                    </span>
+
+                    <small>
+                        تسجيل الوصول: 29 أغسطس
+                    </small>
+
+                </div>
+
+                <div class="guest-profile-status confirmed-status">
+                    مقيم
+                </div>
+
+            </div>
+
+
+            <!-- GUEST 2 -->
+
+            <div class="guest-profile-card">
+
+                <div class="guest-profile-avatar avatar-two">
+                    س
+                </div>
+
+                <div class="guest-profile-info">
+
+                    <div class="guest-name-line">
+
+                        <strong>سارة علي</strong>
+
+                    </div>
+
+                    <span>
+                        Presidential Suite 205
+                    </span>
+
+                    <small>
+                        تسجيل الوصول: 30 أغسطس
+                    </small>
+
+                </div>
+
+                <div class="guest-profile-status pending-status">
+                    قادم
+                </div>
+
+            </div>
+
+
+            <!-- GUEST 3 -->
+
+            <div class="guest-profile-card">
+
+                <div class="guest-profile-avatar avatar-three">
+                    م
+                </div>
+
+                <div class="guest-profile-info">
+
+                    <div class="guest-name-line">
+
+                        <strong>محمد حسن</strong>
+
+                    </div>
+
+                    <span>
+                        Executive Room 308
+                    </span>
+
+                    <small>
+                        تسجيل الوصول: 31 أغسطس
+                    </small>
+
+                </div>
+
+                <div class="guest-profile-status confirmed-status">
+                    مقيم
+                </div>
+
+            </div>
+
+
+            <!-- GUEST 4 -->
+
+            <div class="guest-profile-card">
+
+                <div class="guest-profile-avatar avatar-four">
+                    ن
+                </div>
+
+                <div class="guest-profile-info">
+
+                    <div class="guest-name-line">
+
+                        <strong>نور أحمد</strong>
+
+                    </div>
+
+                    <span>
+                        Deluxe Room 412
+                    </span>
+
+                    <small>
+                        تسجيل الوصول: 01 سبتمبر
+                    </small>
+
+                </div>
+
+                <div class="guest-profile-status cancelled-status">
+                    مغادر
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==================================================
+     HOTEL FEATURES
+================================================== -->
+
+<section class="features" id="restaurant">
+
+
+    <div class="feature-card spa">
+
+        <div class="feature-overlay"></div>
+
+        <div class="feature-content">
+
+            <span>
+                استرخاء وفخامة
+            </span>
+
+            <h3>
+                Spa & Wellness
+            </h3>
+
+            <p>
+                تجربة استرخاء متكاملة لنزلائنا.
+            </p>
+
+            <a href="#">
+                اكتشف المزيد ←
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="feature-card restaurant">
+
+        <div class="feature-overlay"></div>
+
+        <div class="feature-content">
+
+            <span>
+                تجربة طعام استثنائية
+            </span>
+
+            <h3>
+                Royal Restaurant
+            </h3>
+
+            <p>
+                أشهى الأطباق العالمية في أجواء فاخرة.
+            </p>
+
+            <a href="#">
+                اكتشف المزيد ←
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="feature-card pool">
+
+        <div class="feature-overlay"></div>
+
+        <div class="feature-content">
+
+            <span>
+                لحظات لا تنسى
+            </span>
+
+            <h3>
+                Infinity Pool
+            </h3>
+
+            <p>
+                استمتع بإطلالة ساحرة ومسبح فاخر.
+            </p>
+
+            <a href="#">
+                اكتشف المزيد ←
+            </a>
+
+        </div>
+
+    </div>
+
+
+</section>
+
+
+<!-- ==================================================
+     REPORTS
+================================================== -->
+
+<section class="section reports" id="reports">
+
+
+    <div class="section-heading">
+
+
+        <div>
+
+            <span>
+                نظرة سريعة
+            </span>
+
+            <h2>
+                أداء الفندق
+            </h2>
+
+        </div>
+
+
+    </div>
+
+
+    <div class="reports-grid">
+
+
+        <div class="report-card">
+
+
+            <div class="report-header">
+
+                <div>
+
+                    <span>
+                        نسبة الإشغال
+                    </span>
+
+                    <h3>
+                        78%
+                    </h3>
+
+                </div>
+
+                <span class="report-up">
+                    +9.4%
+                </span>
+
+            </div>
+
+
+            <div class="progress">
+
+                <span style="width:78%"></span>
+
+            </div>
+
+
+            <p>
+                مقارنة بالشهر السابق
+            </p>
+
+
+        </div>
+
+
+        <div class="report-card">
+
+
+            <div class="report-header">
+
+                <div>
+
+                    <span>
+                        رضا النزلاء
+                    </span>
+
+                    <h3>
+                        94%
+                    </h3>
+
+                </div>
+
+                <span class="report-up">
+                    ممتاز
+                </span>
+
+            </div>
+
+
+            <div class="progress">
+
+                <span style="width:94%"></span>
+
+            </div>
+
+
+            <p>
+                بناءً على تقييمات النزلاء
+            </p>
+
+
+        </div>
+
+
+        <div class="report-card">
+
+
+            <div class="report-header">
+
+                <div>
+
+                    <span>
+                        الحجوزات الجديدة
+                    </span>
+
+                    <h3>
+                        126
+                    </h3>
+
+                </div>
+
+                <span class="report-up">
+                    +16%
+                </span>
+
+            </div>
+
+
+            <div class="progress">
+
+                <span style="width:82%"></span>
+
+            </div>
+
+
+            <p>
+                خلال آخر 30 يوم
+            </p>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+<!-- ==================================================
+     CHECK-IN & CHECK-OUT
+================================================== -->
+
+<section class="section stay-management" id="checkin">
+
+    <div class="section-heading">
+
+        <div>
+
+            <span>
+                إدارة إقامة النزلاء
+            </span>
+
+            <h2>
+                الوصول والمغادرة
+            </h2>
+
+        </div>
+
+        <span class="section-note">
+            متابعة حركة النزلاء بسهولة
+        </span>
+
+    </div>
+
+
+    <div class="stay-grid">
+
+
+        <!-- CHECK IN -->
+
+        <div class="stay-card check-in-card">
+
+            <div class="stay-card-top">
+
+                <div class="stay-icon">
+                    ✓
+                </div>
+
+                <span class="stay-status">
+                    تسجيل وصول
+                </span>
+
+            </div>
+
+
+            <div class="stay-content">
+
+                <span class="stay-label">
+                    النزيل الحالي
+                </span>
+
+                <h3>
+                    أحمد محمد
+                </h3>
+
+                <p>
+                    Royal Suite 101
+                </p>
+
+            </div>
+
+
+            <div class="stay-info">
+
+                <div>
+                    <span>
+                        تاريخ الوصول
+                    </span>
+
+                    <strong>
+                        29 أغسطس 2026
+                    </strong>
+                </div>
+
+
+                <div>
+                    <span>
+                        وقت الوصول
+                    </span>
+
+                    <strong>
+                        02:30 مساءً
+                    </strong>
+                </div>
+
+            </div>
+
+
+            <div class="stay-footer">
+
+                <span>
+                    الحالة
+                </span>
+
+                <strong>
+                    تم تسجيل الوصول ✓
+                </strong>
+
+            </div>
+
+        </div>
+
+        <!-- CHECK OUT -->
+
+        <div class="stay-card check-out-card">
+
+            <div class="stay-card-top">
+
+                <div class="stay-icon">
+                    →
+                </div>
+
+                <span class="stay-status">
+                    تسجيل مغادرة
+                </span>
+
+            </div>
+
+
+            <div class="stay-content">
+
+                <span class="stay-label">
+                    مغادرة اليوم
+                </span>
+
+                <h3>
+                    سارة علي
+                </h3>
+
+                <p>
+                    Presidential Suite 205
+                </p>
+
+            </div>
+
+
+            <div class="stay-info">
+
+                <div>
+                    <span>
+                        تاريخ المغادرة
+                    </span>
+
+                    <strong>
+                        29 أغسطس 2026
+                    </strong>
+                </div>
+
+
+                <div>
+                    <span>
+                        وقت المغادرة
+                    </span>
+
+                    <strong>
+                        12:00 مساءً
+                    </strong>
+                </div>
+
+            </div>
+
+
+            <div class="stay-footer">
+
+                <span>
+                    الحالة
+                </span>
+
+                <strong>
+                    موعد المغادرة اليوم
+                </strong>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- QUICK STAY INFO -->
+
+        <div class="stay-summary">
+
+            <div class="summary-title">
+
+                <span>
+                    ملخص اليوم
+                </span>
+
+                <h3>
+                    حركة النزلاء
+                </h3>
+
+            </div>
+
+
+            <div class="summary-item">
+
+                <div class="summary-icon arrival">
+                    ↑
+                </div>
+
+                <div>
+
+                    <strong>
+                        14
+                    </strong>
+
+                    <span>
+                        وصول اليوم
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="summary-item">
+
+                <div class="summary-icon departure">
+                    ↓
+                </div>
+
+                <div>
+
+                    <strong>
+                        9
+                    </strong>
+
+                    <span>
+                        مغادرة اليوم
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="summary-item">
+
+                <div class="summary-icon staying">
+                    ♙
+                </div>
+
+                <div>
+
+                    <strong>
+                        184
+                    </strong>
+
+                    <span>
+                        نزيل داخل الفندق
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="summary-footer">
+
+                <span>
+                    آخر تحديث
+                </span>
+
+                <strong>
+                    اليوم 10:45 ص
+                </strong>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+<!-- ==================================================
+     HOTEL SERVICES
+================================================== -->
+
+<section class="hotel-services">
+
+    <div class="section-heading">
+
+        <div>
+
+            <span>
+                خدمات وتجارب Royal Haven
+            </span>
+
+            <h2>
+                خدمات الفندق
+            </h2>
+
+        </div>
+
+        <span class="section-note">
+            كل ما يحتاجه النزيل لإقامة متكاملة
+        </span>
+
+    </div>
+
+
+    <div class="services-grid">
+
+
+        <!-- RESTAURANT -->
+
+        <article class="service-card restaurant-service">
+
+            <div class="service-overlay"></div>
+
+            <div class="service-content">
+
+                <div class="service-icon">
+                    ♨
+                </div>
+
+                <span class="service-label">
+                    تجربة طعام فاخرة
+                </span>
+
+                <h3>
+                    Royal Restaurant
+                </h3>
+
+                <p>
+                    أشهى الأطباق العالمية في أجواء
+                    راقية تليق بضيوفنا.
+                </p>
+
+                <a href="#">
+                    اكتشف الخدمة ←
+                </a>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- SPA -->
+
+        <article class="service-card spa-service">
+
+            <div class="service-overlay"></div>
+
+            <div class="service-content">
+
+                <div class="service-icon">
+                    ✦
+                </div>
+
+                <span class="service-label">
+                    استرخاء وعافية
+                </span>
+
+                <h3>
+                    Royal Spa
+                </h3>
+
+                <p>
+                    جلسات استرخاء وعناية متكاملة
+                    لجسم وعقل أكثر راحة.
+                </p>
+
+                <a href="#">
+                    اكتشف الخدمة ←
+                </a>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- POOL -->
+
+        <article class="service-card pool-service">
+
+            <div class="service-overlay"></div>
+
+            <div class="service-content">
+
+                <div class="service-icon">
+                    ◇
+                </div>
+
+                <span class="service-label">
+                    أجواء منعشة
+                </span>
+
+                <h3>
+                    Infinity Pool
+                </h3>
+
+                <p>
+                    مسبح فاخر مع إطلالة ساحرة
+                    ولحظات لا تُنسى.
+                </p>
+
+                <a href="#">
+                    اكتشف الخدمة ←
+                </a>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- TRANSPORT -->
+
+        <article class="service-card transport-service">
+
+            <div class="service-overlay"></div>
+
+            <div class="service-content">
+
+                <div class="service-icon">
+                    ◆
+                </div>
+
+                <span class="service-label">
+                    راحة في كل رحلة
+                </span>
+
+                <h3>
+                    Royal Transport
+                </h3>
+
+                <p>
+                    خدمة نقل خاصة لضمان وصول
+                    النزيل بكل راحة وأمان.
+                </p>
+
+                <a href="#">
+                    اكتشف الخدمة ←
+                </a>
+
+            </div>
+
+        </article>
+
+
+    </div>
+
+</section>
+
+<!-- ==================================================
+     PROFESSIONAL TEAM
+================================================== -->
+
+<section class="team-section" id="guests">
+
+
+    <div class="team-title">
+
+
+        <span>
+            ROYAL HAVEN CREATIVE TEAM
+        </span>
+
+
+        <h2>
+            فريق العمل
+        </h2>
+
+
+        <p>
+            وراء كل تجربة فاخرة فريق يصنع التفاصيل باحتراف وشغف.
+        </p>
+
+
+    </div>
+
+
+    <div class="team-members">
+
+
+        <!-- MARWA -->
+
+        <div class="member-card">
+
+
+            <div class="member-photo">
+
+                <div class="photo-ring">
+                    م
+                </div>
+
+                <span class="member-number">
+                    01
+                </span>
+
+            </div>
+
+
+            <div class="member-info">
+
+                <span class="member-role">
+                    FRONT-END DEVELOPER
+                </span>
+
+                <h3>
+                    مهندسة مروة
+                </h3>
+
+                <p>
+                     تطوير الواجهة وتحسين
+                    أداء وتجربة المنصة.
+
+                </p>
+
+            </div>
+
+
+            <div class="member-line"></div>
+
+
+        </div>
+
+
+        <!-- AMIRA -->
+
+        <div class="member-card">
+
+
+            <div class="member-photo">
+
+                <div class="photo-ring">
+                    أ
+                </div>
+
+                <span class="member-number">
+                    02
+                </span>
+
+            </div>
+
+
+            <div class="member-info">
+
+                <span class="member-role">
+                    UI / UX DESIGNER
+                </span>
+
+                <h3>
+                    مهندسة أميرة
+                </h3>
+
+                <p>
+                    تصميم الهوية البصرية
+                    وتنسيق تجربة المستخدم.
+                </p>
+
+            </div>
+
+
+            <div class="member-line"></div>
+
+
+        </div>
+
+
+        <!-- AMNA -->
+
+        <div class="member-card">
+
+
+            <div class="member-photo">
+
+                <div class="photo-ring">
+                    آ
+                </div>
+
+                <span class="member-number">
+                    03
+                </span>
+
+            </div>
+
+
+            <div class="member-info">
+
+                <span class="member-role">
+                    FRONT-END DEVELOPER
+                </span>
+
+                <h3>
+                    مهندسة آمنة
+                </h3>
+
+                <p>
+                     تصميم الهوية البصرية
+                    وتنسيق تجربة المستخدم
+                </p>
+
+            </div>
+
+
+            <div class="member-line"></div>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+<!-- ==================================================
+     FOOTER
+================================================== -->
+
+<footer>
+
+
+    <div>
+
+        <strong>
+            Royal Haven
+        </strong>
+
+        <span>
+            Luxury Hotel Manager
+        </span>
+
+    </div>
+
+
+    <p>
+        © 2026 جميع الحقوق محفوظة
+    </p>
+
+
+    <div class="footer-team">
+
+        مهندسة مروة • مهندسة أميرة • مهندسة آمنة
+
+    </div>
+
+    <div class="footer-contact">
+
+    <span>☎ +20 100 123 4567</span>
+
+    <span>✉ info@royalhaven.com</span>
+
+</div>
+
+
+</footer>
+
+
+</main>
+
+
+</div>
+
+
+</body>
+
+</html>
+
